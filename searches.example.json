@@ -58,18 +58,6 @@
     "title_exclude": ["cerco", "cercasi", "scambio", "compro", "ardesia", "gesso", "gessetti", "nera", "nero", "verde", "bambini", "bambino", "giocattolo", "gioco", "luminosa", "proiettore", "cavalletto pittura", "solo pennarelli", "pennarelli per", "cancellino", "adesivo", "pellicola"]
   },
   {
-    "id": "sb_whiteboard",
-    "site": "subito",
-    "search_query": "lavagna magnetica cancellabile",
-    "subito_region": "lazio",
-    "subito_province": "roma",
-    "subito_category": "usato",
-    "min_price": "3",
-    "max_price": "40",
-    "title_must_include": ["lavagna", "whiteboard"],
-    "title_exclude": ["cerco", "cercasi", "scambio", "compro", "ardesia", "gesso", "gessetti", "nera", "nero", "verde", "bambini", "bambino", "giocattolo", "gioco", "luminosa", "proiettore", "cavalletto pittura", "solo pennarelli", "pennarelli per", "cancellino", "adesivo", "pellicola"]
-  },
-  {
     "id": "sb_scaffale",
     "site": "subito",
     "search_query": "scaffale",
@@ -114,6 +102,18 @@
     "max_price": "0",
     "title_must_include": ["regalo", "regalasi", "regalo", "gratis", "gratuito", "gratuita", "omaggio", "in regalo"],
     "title_exclude": ["cerco", "cercasi", "cerco in regalo", "scambio", "compro", "idea regalo", "idee regalo", "confezione regalo", "pacco regalo", "cesto regalo", "buono regalo", "carta regalo", "scatola regalo", "regalo perfetto", "regalo per", "regalo di natale", "regali di natale", "in regalo con", "omaggio con", "spedizione gratuita", "spedizione gratis", "consegna gratuita", "consegna gratis", "gratis la spedizione", "ritiro gratuito", "sgombero gratuito", "sgomberi", "preventivo gratuito", "prova gratuita", "lezione gratuita", "cuccioli", "cucciolo", "gattini", "gattino", "cane", "gatto", "coniglio", "criceto", "pappagallo"]
+  },
+  {
+    "id": "sb_scala",
+    "site": "subito",
+    "search_query": "scala",
+    "subito_region": "lazio",
+    "subito_province": "roma",
+    "subito_category": "arredamento-casalinghi",
+    "min_price": "3",
+    "max_price": "40",
+    "title_must_include": ["scala", "scaletta", "scaleo", "sgabello scala", "scala pieghevole"],
+    "title_exclude": ["cerco", "cercasi", "scambio", "compro", "scala mobile", "a chiocciola", "chiocciola", "corrimano", "ringhiera", "balaustra", "in scala", "scala 1", "modellino", "plastico", "bilancia", "quadro", "poster", "stampa", "libro", "scala reale", "piscina", "letto", "soppalco", "casetta", "giocattolo", "bambini"]
   },
   {
     "id": "li_setter_eu",
