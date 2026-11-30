@@ -46,6 +46,9 @@ class OnceNotifier:
         return getattr(self.telegram, name)
 
 
+LINKEDIN_PER_RUN = 4
+
+
 def load_searches():
     """searches.json in the repo is the main list (easy to edit). The SEARCHES_JSON secret is only a fallback."""
     if os.path.exists('searches.json'):
@@ -105,14 +108,21 @@ def main():
     except (OSError, ValueError):
         stamps = {}
     now = time.time()
-    due = []
+    due, li_due = [], []
     for s in searches:
         key = s.get('id') or f"{s.get('site')}:{s.get('search_query')}"
         every = float(s.get('every_min', 0) or 0) * 60
         if every and now - stamps.get(key, 0) < every - 60:
             continue
+        (li_due if s.get('site') == 'linkedin' else due).append((stamps.get(key, 0), key, s))
+    # LinkedIn refuses bursts: only the most overdue few per run, the rest wait for the next run.
+    li_due.sort(key=lambda x: x[0])
+    picked = [x for x in due] + li_due[:LINKEDIN_PER_RUN]
+    if len(li_due) > LINKEDIN_PER_RUN:
+        logging.info(f"LinkedIn: {len(li_due) - LINKEDIN_PER_RUN} search(es) postponed to the next run")
+    for _, key, _s in picked:
         stamps[key] = now
-        due.append(s)
+    due = [x[2] for x in picked]
     os.makedirs('data', exist_ok=True)
     with open(stamp_path, 'w', encoding='utf-8') as f:
         json.dump(stamps, f)
@@ -128,12 +138,16 @@ def main():
         except Exception as e:  # one broken search must not stop the others
             failures += 1
             logging.error(f"[{w.name}] failed: {e}")
+            if s.get('site') == 'linkedin':  # refused: try this one again next run, not in 1-2 hours
+                stamps[s.get('id') or f"linkedin:{s.get('search_query')}"] = 0
         finally:
             if client:
                 try:
                     client.close()
                 except Exception:
                     pass
+    with open(stamp_path, 'w', encoding='utf-8') as f:
+        json.dump(stamps, f)
     if notifier:
         notifier.save()
     # Only fail the run if every search failed, so you get GitHub's failure email for real outages.

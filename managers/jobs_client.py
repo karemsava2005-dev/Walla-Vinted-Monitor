@@ -13,6 +13,7 @@ import requests
 from datalayer.listing import Listing
 
 _LAST_LI = 0.0
+_LI_BLOCKED = False   # set after LinkedIn refuses us: stop asking for the rest of this run
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
@@ -64,11 +65,13 @@ class LinkedInClient:
         if getattr(item, 'remote', True):
             p['f_WT'] = '2'                                       # remote only
         p.update(getattr(item, 'linkedin_params', {}) or {})     # e.g. f_JT=P for part-time
-        global _LAST_LI
+        global _LAST_LI, _LI_BLOCKED
+        if _LI_BLOCKED:
+            raise JobsError("LinkedIn asked us to slow down earlier in this run - skipped, will retry next run")
         last = None
-        for attempt in range(3):
+        for attempt in range(2):
             # LinkedIn answers 429 when searches come back to back: keep ~12-20 s between requests.
-            wait = _LAST_LI + random.uniform(12, 20) - time.time()
+            wait = _LAST_LI + random.uniform(15, 25) - time.time()
             if wait > 0:
                 time.sleep(wait)
             r = self.s.get(f"{self.URL}?{urlencode(p)}", timeout=20)
@@ -76,7 +79,9 @@ class LinkedInClient:
             if r.status_code == 200:
                 return region_filter(item, self._parse(r.text), self.logger)
             last = r.status_code
-            time.sleep(20 * (attempt + 1))
+            time.sleep(30)
+        if last == 429:
+            _LI_BLOCKED = True
         raise JobsError(f"LinkedIn answered HTTP {last} (429 = too many requests, 999 = blocked)")
 
     def _parse(self, text):
@@ -97,6 +102,8 @@ class LinkedInClient:
     def fetch_description(self, listing):
         """Open the job's public page: full description + LinkedIn's criteria (seniority, type, industry)."""
         global _LAST_LI
+        if _LI_BLOCKED:
+            return listing.description
         jid = listing.slug
         for attempt in range(2):
             wait = _LAST_LI + random.uniform(8, 14) - time.time()
