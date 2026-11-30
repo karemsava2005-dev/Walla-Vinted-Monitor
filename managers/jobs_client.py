@@ -63,6 +63,7 @@ class LinkedInClient:
              'f_TPR': 'r86400', 'sortBy': 'DD', 'start': '0'}   # posted in the last 24 h, newest first
         if getattr(item, 'remote', True):
             p['f_WT'] = '2'                                       # remote only
+        p.update(getattr(item, 'linkedin_params', {}) or {})     # e.g. f_JT=P for part-time
         global _LAST_LI
         last = None
         for attempt in range(3):

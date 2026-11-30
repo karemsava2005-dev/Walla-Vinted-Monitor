@@ -73,6 +73,7 @@ class ItemMonitor:
     def _jobs(self, d):
         self.indeed_domain = d.get('indeed_domain', 'www')
         self.remote = d.get('remote', True)
+        self.linkedin_params = d.get('linkedin_params', {})
         self.subito_region = d.get('subito_region', 'lazio')
         self.subito_province = d.get('subito_province', 'roma')
         self.subito_category = d.get('subito_category', 'usato')
