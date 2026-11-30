@@ -267,8 +267,9 @@
     "every_min": "120",
     "title_exclude": ["cameriere", "cameriera", "camerieri", "waiter", "waitress", "barista", "barman", "bartender", "sommelier", "bar/", "cocktail", "enoteca", "vino", "vini", "wine", "birra", "beer", "birreria", "drink", "alcol", "discoteca", "night club", "nightclub", "lounge", "rider", "consegne", "consegna", "delivery", "fattorino", "corriere", "autista", "driver", "patente", "salumeria", "salumi", "norcineria", "maiale", "pork", "casinò", "casino", "scommesse", "sala giochi", "slot", "lotto", "tabaccheria", "sigarette", "tabacchi", "vape", "svapo", "cannabis", "cbd", "intimo", "lingerie", "senior", "manager", "responsabile", "store manager", "direttore", "director", "head of", "coordinatore", "stage", "tirocinio", "intern", "internship", " pub", "pub ", "bar ", "sr ", "supervisor", "specialist", "account"],
     "region_include": ["rome", "roma"],
-    "description_exclude": ["bevande alcoliche", "alcolici", "superalcolici", "somministrazione di alcol", "cocktail", "bartender", "enoteca", "discoteca", "sala slot", "scommesse", "patente b obbligatoria", "automunito", "automunita", "patente di guida"],
-    "title_must_include": ["cassiere", "cassiera", "cassieri", "cassa", "receptionist", "front office"]
+    "description_exclude": ["bevande alcoliche", "alcolici", "superalcolici", "somministrazione di alcol", "cocktail", "bartender", "enoteca", "discoteca", "sala slot", "scommesse", "patente b obbligatoria", "automunito", "automunita", "patente di guida", "supermercato", "ipermercato", "punto vendita alimentare", "reparto alcolici"],
+    "title_must_include": ["cassiere", "cassiera", "cassieri", "cassa", "receptionist", "front office"],
+    "region_exclude": ["supermercato", "supermercati", "supermarket", "ipermercato", "minimarket", "alimentari", "gdo", "conad", "coop", "carrefour", "esselunga", "lidl", "eurospin", "pam", "panorama", "todis", "aldi", "penny", "tigre", "despar", "famila", "sigma", "crai", "simply", "tuodì", "tuodi", "elite supermercati", "in's mercato", "md spa", "dok", "iper", "naturasì", "naturasi", "bennet", "unes", "il gigante", "decò", "deco"]
   },
   {
     "id": "li_pt_scaffalista",
@@ -280,8 +281,9 @@
     "every_min": "120",
     "title_exclude": ["cameriere", "cameriera", "camerieri", "waiter", "waitress", "barista", "barman", "bartender", "sommelier", "bar/", "cocktail", "enoteca", "vino", "vini", "wine", "birra", "beer", "birreria", "drink", "alcol", "discoteca", "night club", "nightclub", "lounge", "rider", "consegne", "consegna", "delivery", "fattorino", "corriere", "autista", "driver", "patente", "salumeria", "salumi", "norcineria", "maiale", "pork", "casinò", "casino", "scommesse", "sala giochi", "slot", "lotto", "tabaccheria", "sigarette", "tabacchi", "vape", "svapo", "cannabis", "cbd", "intimo", "lingerie", "senior", "manager", "responsabile", "store manager", "direttore", "director", "head of", "coordinatore", "stage", "tirocinio", "intern", "internship", " pub", "pub ", "bar ", "sr ", "supervisor", "specialist", "account"],
     "region_include": ["rome", "roma"],
-    "description_exclude": ["bevande alcoliche", "alcolici", "superalcolici", "somministrazione di alcol", "cocktail", "bartender", "enoteca", "discoteca", "sala slot", "scommesse", "patente b obbligatoria", "automunito", "automunita", "patente di guida"],
-    "title_must_include": ["scaffalista", "scaffalisti", "rifornimento", "riassortimento", "merchandiser", "addetto/a al reparto", "reparto"]
+    "description_exclude": ["bevande alcoliche", "alcolici", "superalcolici", "somministrazione di alcol", "cocktail", "bartender", "enoteca", "discoteca", "sala slot", "scommesse", "patente b obbligatoria", "automunito", "automunita", "patente di guida", "supermercato", "ipermercato", "punto vendita alimentare", "reparto alcolici"],
+    "title_must_include": ["scaffalista", "scaffalisti", "rifornimento", "riassortimento", "merchandiser", "addetto/a al reparto", "reparto"],
+    "region_exclude": ["supermercato", "supermercati", "supermarket", "ipermercato", "minimarket", "alimentari", "gdo", "conad", "coop", "carrefour", "esselunga", "lidl", "eurospin", "pam", "panorama", "todis", "aldi", "penny", "tigre", "despar", "famila", "sigma", "crai", "simply", "tuodì", "tuodi", "elite supermercati", "in's mercato", "md spa", "dok", "iper", "naturasì", "naturasi", "bennet", "unes", "il gigante", "decò", "deco"]
   },
   {
     "id": "li_pt_vendita",
@@ -293,8 +295,9 @@
     "every_min": "120",
     "title_exclude": ["cameriere", "cameriera", "camerieri", "waiter", "waitress", "barista", "barman", "bartender", "sommelier", "bar/", "cocktail", "enoteca", "vino", "vini", "wine", "birra", "beer", "birreria", "drink", "alcol", "discoteca", "night club", "nightclub", "lounge", "rider", "consegne", "consegna", "delivery", "fattorino", "corriere", "autista", "driver", "patente", "salumeria", "salumi", "norcineria", "maiale", "pork", "casinò", "casino", "scommesse", "sala giochi", "slot", "lotto", "tabaccheria", "sigarette", "tabacchi", "vape", "svapo", "cannabis", "cbd", "intimo", "lingerie", "senior", "manager", "responsabile", "store manager", "direttore", "director", "head of", "coordinatore", "stage", "tirocinio", "intern", "internship", " pub", "pub ", "bar ", "sr ", "supervisor", "specialist", "account"],
     "region_include": ["rome", "roma"],
-    "description_exclude": ["bevande alcoliche", "alcolici", "superalcolici", "somministrazione di alcol", "cocktail", "bartender", "enoteca", "discoteca", "sala slot", "scommesse", "patente b obbligatoria", "automunito", "automunita", "patente di guida"],
-    "title_must_include": ["addetto vendita", "addetta vendita", "addetto/a vendita", "addetto/a alla vendita", "addetto alle vendite", "sales assistant", "sales advisor", "commesso", "commessa", "shop assistant"]
+    "description_exclude": ["bevande alcoliche", "alcolici", "superalcolici", "somministrazione di alcol", "cocktail", "bartender", "enoteca", "discoteca", "sala slot", "scommesse", "patente b obbligatoria", "automunito", "automunita", "patente di guida", "supermercato", "ipermercato", "punto vendita alimentare", "reparto alcolici"],
+    "title_must_include": ["addetto vendita", "addetta vendita", "addetto/a vendita", "addetto/a alla vendita", "addetto alle vendite", "sales assistant", "sales advisor", "commesso", "commessa", "shop assistant"],
+    "region_exclude": ["supermercato", "supermercati", "supermarket", "ipermercato", "minimarket", "alimentari", "gdo", "conad", "coop", "carrefour", "esselunga", "lidl", "eurospin", "pam", "panorama", "todis", "aldi", "penny", "tigre", "despar", "famila", "sigma", "crai", "simply", "tuodì", "tuodi", "elite supermercati", "in's mercato", "md spa", "dok", "iper", "naturasì", "naturasi", "bennet", "unes", "il gigante", "decò", "deco"]
   },
   {
     "id": "li_pt_magazzino",
@@ -306,8 +309,9 @@
     "every_min": "120",
     "title_exclude": ["cameriere", "cameriera", "camerieri", "waiter", "waitress", "barista", "barman", "bartender", "sommelier", "bar/", "cocktail", "enoteca", "vino", "vini", "wine", "birra", "beer", "birreria", "drink", "alcol", "discoteca", "night club", "nightclub", "lounge", "rider", "consegne", "consegna", "delivery", "fattorino", "corriere", "autista", "driver", "patente", "salumeria", "salumi", "norcineria", "maiale", "pork", "casinò", "casino", "scommesse", "sala giochi", "slot", "lotto", "tabaccheria", "sigarette", "tabacchi", "vape", "svapo", "cannabis", "cbd", "intimo", "lingerie", "senior", "manager", "responsabile", "store manager", "direttore", "director", "head of", "coordinatore", "stage", "tirocinio", "intern", "internship", " pub", "pub ", "bar ", "sr ", "supervisor", "specialist", "account"],
     "region_include": ["rome", "roma"],
-    "description_exclude": ["bevande alcoliche", "alcolici", "superalcolici", "somministrazione di alcol", "cocktail", "bartender", "enoteca", "discoteca", "sala slot", "scommesse", "patente b obbligatoria", "automunito", "automunita", "patente di guida"],
-    "title_must_include": ["magazziniere", "magazziniera", "magazzino", "warehouse", "picking", "mulettista"]
+    "description_exclude": ["bevande alcoliche", "alcolici", "superalcolici", "somministrazione di alcol", "cocktail", "bartender", "enoteca", "discoteca", "sala slot", "scommesse", "patente b obbligatoria", "automunito", "automunita", "patente di guida", "supermercato", "ipermercato", "punto vendita alimentare", "reparto alcolici"],
+    "title_must_include": ["magazziniere", "magazziniera", "magazzino", "warehouse", "picking", "mulettista"],
+    "region_exclude": ["supermercato", "supermercati", "supermarket", "ipermercato", "minimarket", "alimentari", "gdo", "conad", "coop", "carrefour", "esselunga", "lidl", "eurospin", "pam", "panorama", "todis", "aldi", "penny", "tigre", "despar", "famila", "sigma", "crai", "simply", "tuodì", "tuodi", "elite supermercati", "in's mercato", "md spa", "dok", "iper", "naturasì", "naturasi", "bennet", "unes", "il gigante", "decò", "deco"]
   },
   {
     "id": "li_pt_pulizie",
@@ -319,7 +323,8 @@
     "every_min": "120",
     "title_exclude": ["cameriere", "cameriera", "camerieri", "waiter", "waitress", "barista", "barman", "bartender", "sommelier", "bar/", "cocktail", "enoteca", "vino", "vini", "wine", "birra", "beer", "birreria", "drink", "alcol", "discoteca", "night club", "nightclub", "lounge", "rider", "consegne", "consegna", "delivery", "fattorino", "corriere", "autista", "driver", "patente", "salumeria", "salumi", "norcineria", "maiale", "pork", "casinò", "casino", "scommesse", "sala giochi", "slot", "lotto", "tabaccheria", "sigarette", "tabacchi", "vape", "svapo", "cannabis", "cbd", "intimo", "lingerie", "senior", "manager", "responsabile", "store manager", "direttore", "director", "head of", "coordinatore", "stage", "tirocinio", "intern", "internship", " pub", "pub ", "bar ", "sr ", "supervisor", "specialist", "account"],
     "region_include": ["rome", "roma"],
-    "description_exclude": ["bevande alcoliche", "alcolici", "superalcolici", "somministrazione di alcol", "cocktail", "bartender", "enoteca", "discoteca", "sala slot", "scommesse", "patente b obbligatoria", "automunito", "automunita", "patente di guida"],
-    "title_must_include": ["pulizie", "pulizia", "cleaning", "cleaner", "housekeeping"]
+    "description_exclude": ["bevande alcoliche", "alcolici", "superalcolici", "somministrazione di alcol", "cocktail", "bartender", "enoteca", "discoteca", "sala slot", "scommesse", "patente b obbligatoria", "automunito", "automunita", "patente di guida", "supermercato", "ipermercato", "punto vendita alimentare", "reparto alcolici"],
+    "title_must_include": ["pulizie", "pulizia", "cleaning", "cleaner", "housekeeping"],
+    "region_exclude": ["supermercato", "supermercati", "supermarket", "ipermercato", "minimarket", "alimentari", "gdo", "conad", "coop", "carrefour", "esselunga", "lidl", "eurospin", "pam", "panorama", "todis", "aldi", "penny", "tigre", "despar", "famila", "sigma", "crai", "simply", "tuodì", "tuodi", "elite supermercati", "in's mercato", "md spa", "dok", "iper", "naturasì", "naturasi", "bennet", "unes", "il gigante", "decò", "deco"]
   }
 ]
