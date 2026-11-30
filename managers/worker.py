@@ -48,7 +48,8 @@ def filter_reason(item, listing):
 def desc_reason(item, listing):
     """None if the description passes the description filters, otherwise a short reason."""
     desc = (listing.description or '').lower()
-    if item.description_must_include and not _has_words(desc, item.description_must_include):
+    # the title counts too: a title that already says "inbound" passes even if the page couldn't be opened
+    if item.description_must_include and not _has_words((listing.title or '').lower() + ' ' + desc, item.description_must_include):
         return "description missing required word"
     hit = next((w for w in item.description_exclude if w in desc), None)
     if hit:

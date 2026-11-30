@@ -192,7 +192,7 @@ class RemotiveClient:
         for j in r.json().get('jobs', []):
             loc = j.get('candidate_required_location') or ''
             out.append(Listing(id=f"rm{j.get('id')}", title=j.get('title') or '',
-                               description=_clean(j.get('description'))[:400], price=None, currency='',
+                               description=_clean(j.get('description'))[:5000], price=None, currency='',
                                location=" · ".join(x for x in (j.get('company_name'), loc) if x),
                                allows_shipping=None, slug=str(j.get('id')), url=j.get('url'), site='remotive'))
         return region_filter(item, out, self.logger)
