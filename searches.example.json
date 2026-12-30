@@ -34,16 +34,16 @@
     "subito_category": "arredamento-casalinghi"
   },
   {
-    "id": "sb_appendiabiti",
+    "id": "sb_tavolo",
     "site": "subito",
-    "search_query": "appendiabiti",
+    "search_query": "tavolo",
     "subito_region": "lazio",
     "subito_province": "roma",
     "subito_category": "arredamento-casalinghi",
-    "min_price": "2",
+    "min_price": "5",
     "max_price": "40",
-    "title_must_include": ["appendiabiti", "attaccapanni", "appendi abiti", "stender", "appendino"],
-    "title_exclude": ["cerco", "cercasi", "scambio", "compro", "stendino", "stendibiancheria", "stender per", "ricambi", "adesivi", "ganci per porta auto", "vetrina negozio"]
+    "title_must_include": ["tavolo", "tavoli", "tavolino", "tavolini"],
+    "title_exclude": ["cerco", "cercasi", "scambio", "compro", "sedie per", "sedia per", "tovaglia", "tovaglie", "tovagliette", "centrotavola", "runner", "lampada da tavolo", "da tavolo", "gambe per", "solo gambe", "piano per", "solo piano", "ping pong", "biliardo", "calcio balilla", "calcetto", "miniatura", "giocattolo", "bambole", "fasciatoio", "ricambi"]
   },
   {
     "id": "sb_lavagna",
